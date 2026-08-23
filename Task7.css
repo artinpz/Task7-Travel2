@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Krona+One&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    overflow: hidden;
+}
+
+:root {
+    --main-font: "Poppins", sans-serif;
+    --sec-font:  "Bebas Neue", sans-serif;
+    --logo-font: "Oswald", sans-serif;
+
+    --main-color:  #2E2E2E;
+    --sec-color:   #F77A40;
+    --third-color: #ABABAB;
+}
+
+nav .hamburger-menu{
+    display: none;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+nav .logo p{
+    font-family: var(--logo-font);
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--main-color);
+}
+
+nav .logo span{
+    font-family: var(--logo-font);
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--sec-color);
+}
+
+nav .menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav .menu ul{
+    display: flex;
+    gap: 48px;
+    list-style: none;
+}
+
+nav .menu ul li a{
+    text-decoration: none;
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--main-color);
+}
+
+#des{
+    border-bottom: 6px solid var(--sec-color);
+    border-radius: 8px;
+}
+
+nav .buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+nav .buttons a{
+    text-decoration: none;
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--main-color);
+}
+
+#signin{
+    width: 140px;
+    height: 48px;
+    border-radius: 8px;
+    background-color: var(--sec-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+}
+
+section{
+    display: flex;
+}
+
+.left-box{
+    width: 700px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+    left: 135px;
+    top: 65px;
+}
+
+.left-box h1{
+    width: 700px;
+    font-family: var(--sec-font);
+    font-size: 105px;
+    font-weight: 400;
+    line-height: 128px;
+    color: var(--main-color);
+}
+
+.left-box span{
+    color: var(--sec-color);
+}
+
+.left-box p{
+    width: 600px;
+    font-family: var(--main-font);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 40px;
+    color: var(--main-color);
+    opacity: 50%;
+}
+
+.right-box{
+    position: relative;
+    top: -110px;
+    right: 190px;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-box .woman-text{
+    width: 252px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 24px 50px #0000001A;
+}
+
+.right-box .woman-text span{
+    font-family: var(--main-font);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 40px;
+    color: var(--main-color);
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+}
+
+#key{
+    position: relative;
+    top: -745px;
+    left: 300px;
+}
+
+#passport{
+    width: 241px;
+    align-self: flex-end;
+    position: relative;
+    top: -870px;
+    right: 170px;
+}
+
+#map{
+    width: 235px;
+    position: relative;
+    top: -510px;
+    left: 405px;
+}
+
+#dir{
+    width: 219px;
+    align-self: flex-end;
+    position: relative;
+    top: -625px;
+    right: 90px;
+}
+
+.phone{
+    width: 310px;
+    height: 99px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-radius: 16px;
+    background-color: #fff;
+    box-shadow: 0 24px 50px #0000001A;
+    align-self: flex-end;
+    position: relative;
+    top: -535px;
+    right: 160px;
+}
+
+.phone .img{
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--sec-color);
+    border-radius: 100%;
+    margin-left: 16px;
+}
+
+.phone .text{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.phone .text p{
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--sec-color);
+}
+
+.phone .text span{
+    font-family: var(--main-font);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--main-color);
+}
+
+footer{
+    width: 880px;
+    height: 211px;
+    position: relative;
+    left: 135px;
+    top: -835px;
+}
+
+.tabs{
+    width: 468px;
+    height: 80px;
+    display: flex;
+    box-shadow: 0 24px 50px #0000001A;
+    border-top-left-radius: 40px;
+}
+
+.tabs .tab-box{
+    width: 156px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background-color: #ABABAB26;
+}
+
+.tabs .tab-box span{
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--main-color);
+    opacity: 50%;
+}
+
+#flight{
+    border-top-left-radius: 40px;
+    background-color: #fff;
+}
+
+#flight-text{
+    color: var(--sec-color);
+    opacity: 100%;
+}
+
+.content{
+    width: 880px;
+    height: 131px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #fff;
+    border-radius: 0 40px 40px 40px;
+    box-shadow: 0 24px 50px #0000001A;
+}
+
+.content .destination{
+    width: 256px;
+    height: 67px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-right: 1px solid #ABABAB;
+}
+
+.content .destination p{
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--third-color);
+}
+
+.content .destination .des-text{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.content .destination .des-text .left{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.content .destination .des-text .left span{
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--main-color);
+}
+
+.content .date{
+    width: 248px;
+    height: 67px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.content .date p{
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--third-color);
+}
+
+.content .date .date-text{
+    display: flex;
+    align-items: center;
+    gap: 64px;
+}
+
+.content .date .left-date{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.content .date .left-date span{
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--main-color);
+}
+
+.button{
+    width: 160px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background-color: #1C0E07;
+}
+
+.button a{
+    text-decoration: none;
+    font-family: var(--main-font);
+    font-size: 18px;
+    font-weight: 500;
+    color: #FFFFFF;
+}

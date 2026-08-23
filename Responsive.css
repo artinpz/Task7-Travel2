@@ -1,0 +1,150 @@
+
+@media(max-width:426px) {
+
+    nav .menu{
+        display: none;
+    }
+
+    nav .buttons{
+        display: none;
+    }
+
+    nav .hamburger-menu{
+        display: block;
+        position: relative;
+        left: 710px;
+
+    }
+
+    nav .hamburger-menu img{
+        width: 158px;
+        margin-top: 15px;
+    }
+
+    nav .logo{
+        position: relative;
+        left: 100px;
+    }
+
+    nav{
+        margin: 0;
+        align-items: center;
+    }
+
+    section{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        margin-top: 70px;
+        
+    }
+
+    .left-box{
+        top: 30px;
+        left: 205px;
+    }
+
+    .left-box p{
+        display: none;
+    }
+
+    .left-box h1{
+        font-size: 120px;
+        text-align: center;
+    }
+
+    .right-box{
+        top: -145px;
+        right: 140px;
+    }
+
+    .right-box .woman img{
+        overflow-x: hidden;
+    }
+
+    #key{
+        position: unset;
+        width: 450px;
+    }
+
+    #passport{
+        position: unset;
+        width: 450px;
+    }
+
+    #map{
+        position: unset;
+        width: 450px;
+    }
+
+    #dir{
+        position: unset;
+        width: 450px;
+    }
+
+    .phone{
+        position: unset;
+        width: 204%;
+        justify-content: center;
+    }
+
+    .info{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        position: relative;
+        left: 260px;
+        top: -300px;
+    }
+
+    footer{
+        top: -350px;
+        left: 135px;
+    }
+
+    .tabs{
+        width: 880px;
+        border-top-right-radius: 40px;
+    }
+
+    .tabs .tab-box{
+        width: 293.33px;
+    }
+
+    #rent{
+        border-top-right-radius: 40px;
+    }
+
+    .content{
+        height: 100%;
+        display: grid;
+        place-items: center;
+        grid-template-columns: repeat(2, 1fr);
+        border-radius: 0 0px 40px 40px;
+    }
+
+    .content .destination{
+        width: 440px;
+    }
+
+    .content .destination p{
+        position: relative;
+        left: 100px;
+    }
+
+    .content .destination .des-text{
+        position: relative;
+        left: 100px;
+    }
+
+    .content .date .date-text{
+        gap: 24px;
+    }
+
+    .button{
+        width: 190%;
+        position: relative;
+        left: 220px;
+    }
+
+}
